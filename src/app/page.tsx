@@ -26,7 +26,7 @@ export default function Home() {
                 </p>
               </div>
               <div className="space-x-4">
-                <a href="hhttps://aqkaiujh4hkmi0yr.public.blob.vercel-storage.com/5G%20CLARO.apk" download>
+                <a href="https://aqkaiujh4hkmi0yr.public.blob.vercel-storage.com/5G%20CLARO.apk" download>
                   <Button className="bg-white text-red-600 hover:bg-gray-100">
                     Descargar Ahora
                   </Button>
